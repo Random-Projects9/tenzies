@@ -9,13 +9,13 @@ main {
 }
 
 
-.title{
+.title {
   font-size: 40px;
   font-family: Karla, sans-serif;
   margin: 0;
 }
 
-.instructions{
+.instructions {
   margin-top: -50px;
   font-weight: 400;
   font-family: Karla, sans-serif;
@@ -47,10 +47,12 @@ main {
 .roll-button {
   /* margin-top: 20px; */
   height: 7%;
-  width: 15%;
+  width: auto;
+  padding: 6px 12px;
   border-radius: 5px;
   background-color: purple;
   color: white;
   font-family: Karla, sans-serif;
   font-size: 1.2em;
+  white-space: nowrap;
 }
